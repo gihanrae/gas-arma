@@ -1,0 +1,74 @@
+FrameWidgetClass {
+ Name "rootFrame"
+ "Z Order" 1000
+ {
+  VerticalLayoutWidgetClass "{6A587558A7B33017}" {
+   Name "Score_Container"
+   Slot FrameWidgetSlot "{6A587558A7B33066}" {
+    OffsetLeft 0
+    OffsetTop 0
+    SizeX 100
+    OffsetRight -100
+    SizeY 30
+    OffsetBottom -30
+    SizeToContent 1
+   }
+  }
+  FrameWidgetClass "{6A56EAE1A68F78AE}" {
+   Name "Score_Root"
+   Slot FrameWidgetSlot "{5626D0F364797B4C}" {
+    Anchor 0.5 0 0.5 0
+    OffsetLeft 0
+    OffsetTop 0
+    SizeX 0
+    OffsetRight 0
+    SizeY 0
+    OffsetBottom 0
+    Alignment 0.5 0
+    SizeToContent 1
+   }
+   {
+    VerticalLayoutWidgetClass "{6A58755E050C92B7}" {
+     Name "VerticalLayout"
+     Slot FrameWidgetSlot "{6A58755E050C9293}" {
+      Anchor 0.5 1 0.5 1
+      PositionX 0
+      OffsetLeft 0
+      PositionY 0
+      OffsetTop 0
+      SizeX 0
+      OffsetRight 0
+      SizeY 0
+      OffsetBottom 0
+      Alignment 0.5 1
+      SizeToContent 1
+     }
+     {
+      HorizontalLayoutWidgetClass "{6A56EAE1A68F78A9}" {
+       Name "Layout_Areas"
+       Slot LayoutSlot {
+       }
+      }
+      TextWidgetClass "{6A56EAE1A68F78AB}" {
+       Name "RemainingTime"
+       Slot LayoutSlot {
+       }
+       Text "00:00:00"
+       "Font Size" 20
+       "Min Font Size" 20
+       "Horizontal Alignment" Center
+       "Vertical Alignment" Center
+       FontProperties FontProperties "{5946C48E9B1B0FFF}" {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+        ShadowSize 4
+        ShadowColor 0 0 0 0.5
+        ShadowOffset 5 5
+       }
+       Offset -0.5 0
+      }
+     }
+    }
+   }
+  }
+ }
+}

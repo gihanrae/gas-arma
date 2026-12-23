@@ -1,0 +1,17 @@
+SCR_PlayerController : "{225E51284CC95CFA}Prefabs/Characters/Core/DefaultPlayerControllerMP.et" {
+ ID "1A9BA6BEFA06E3B1"
+ components {
+  SCR_HUDManagerComponent "{2FDC275D9EBCDB8B}" {
+   InfoDisplays {
+    SCR_CaptureAndHoldTeamScoreDisplay "{5946E329A8D8281E}" {
+     m_LayoutPath "{649739A222C86E51}UI/layouts/HUD/CaptureAndHold/CaptureAndHoldScoringLayout.layout"
+     m_rObjectiveHUDLayout "{9DB990C767D4ADFB}UI/layouts/HUD/CaptureAndHold/CaptureAndHoldObjectiveElementLayout.layout"
+     m_rTeamScoreLayout "{16534BBC97C5C5F3}UI/layouts/HUD/CaptureAndHold/CaptureAndHoldScoreTeam.layout"
+    }
+    SCR_CaptureAndHoldObjectiveDisplay "{5946E329A9344C0D}" {
+     m_rObjectiveHUDLayout "{9DB990C767D4ADFB}UI/layouts/HUD/CaptureAndHold/CaptureAndHoldObjectiveElementLayout.layout"
+    }
+   }
+  }
+ }
+}

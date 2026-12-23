@@ -1,0 +1,16 @@
+SCR_ChimeraCharacter : "{DE3786C0C6C978D4}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_BaseLoadout.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_CharacterInventoryStorageComponent "{520EA1D2DB118DAC}" {
+   components {
+    SCR_EquipmentStorageComponent "{56B49DA9722B635D}" {
+     InitialStorageSlots {
+      NCM_GPSStorageSlot NCM_GPSSlot {
+       Prefab "{BBBFDE74332B7D1D}Prefabs/Items/Equipment/GPS/NCM_GPS_Item.et"
+      }
+     }
+    }
+   }
+  }
+ }
+}

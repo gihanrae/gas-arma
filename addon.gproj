@@ -1,0 +1,22 @@
+GameProject {
+ ID "GAS"
+ GUID "6A56C08BF473A077"
+ TITLE "GAS"
+ Dependencies {
+  "58D0FB3206B6F859" "6A2361400E61A3F8" "5965550F24A0C152" "B704D613E433276B" "69AAE2C23EA0B699" "644B042109700804"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}

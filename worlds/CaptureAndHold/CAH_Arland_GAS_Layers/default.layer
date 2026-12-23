@@ -1,0 +1,368 @@
+SCR_BaseGameMode GameMode_CaptureAndHold : "{26758D3CAD920EF2}Prefabs/MP/Modes/CaptureAndHold/GameMode_CaptureAndHold.et" {
+ components {
+  SCR_CaptureAndHoldManager "{5918D676431D9060}" {
+   m_bPersistentAreaFactions 1
+  }
+  SCR_ScoringSystemComponent "{56B6E8B5672C8335}" {
+   Enabled 0
+   m_aActions {
+    EndGameAction "{56B6E8B55072E456}" {
+     m_iScoreLimit 99999
+    }
+   }
+  }
+  SCR_WelcomeScreenComponent "{5D34CBCAF837769A}" {
+   Enabled 0
+  }
+  SCR_WelcomeScreenComponent "{6A605E75A049A783}" {
+   m_BaseLayout SCR_WelcomeScreenThreeHorizontalColumns "{6A605E75AE8F2D63}" {
+    m_LeftColumn SCR_DebriefingScreenBigImageContent "{6A605E755DB0C3C7}" {
+     m_sContentImage "{7604542309BE9BD6}Images/Overview.edds"
+    }
+    m_MiddleColumn SCR_WelcomeScreenMissionObjectivesContent "{6A605E74AA9AFF27}" {
+     m_sTitleText "Objectives"
+     m_aMissionObjectives {
+      SCR_WelcomeScreenMissionObjectives "{6A605E744174F691}" {
+       m_sObjectiveQuadName "Heal"
+       m_sDescription "Capture starting point."
+      }
+      SCR_WelcomeScreenMissionObjectives "{6A605E7478C45404}" {
+       m_sObjectiveQuadName "Heal"
+       m_sDescription "Gear up from arsenal."
+      }
+      SCR_WelcomeScreenMissionObjectives "{6A605E7478F2B4EF}" {
+       m_sObjectiveQuadName "Heal"
+       m_sDescription "Defeat enemy factions and take control over arland."
+      }
+     }
+    }
+    m_RightColumn SCR_WelcomeScreenIntroductionContent "{6A605E74560F350D}" {
+     m_bIsInteractible 1
+     m_sTitleText "Introduction"
+     m_aIntroduction {
+      SCR_WelcomeScreenIntroduction "{6A605E745C1B8ED6}" {
+       m_sContentTitleText "Ground Assault Survival"
+       m_sContentDescriptionText "To win, team must capture all bases."
+      }
+     }
+    }
+   }
+  }
+ }
+}
+SCR_FactionManager FactionManager_Editor1 : "{4A188E44289B9A50}Prefabs/MP/Managers/Factions/FactionManager_Editor.et" {
+ Factions {
+  SCR_Faction "{56DEAC40D2DBC8B1}" {
+   m_bIsPlayable 1
+  }
+  SCR_Faction "{56DEAC40D3C2E623}" {
+   m_bIsPlayable 1
+  }
+  SCR_Faction "{56DEAC40D132400B}" {
+   m_bIsPlayable 1
+  }
+  SCR_Faction "{607AA5C7A94496DA}" : "{3FA20B01D950D31F}Configs/Factions/CIV.conf" {
+  }
+ }
+}
+Vehicle S105_white1 : "{63880E311299A016}Prefabs/Vehicles/Wheeled/S105/S105_white.et" {
+ coords 2503.462 147.595 2275.664
+}
+Vehicle S105_red1 : "{85F0BD6AF0F42D6D}Prefabs/Vehicles/Wheeled/S105/S105_red.et" {
+ coords 3111.335 16 2745.086
+}
+SCR_DestructibleBuildingEntity : "{8E796437146BA2D2}Prefabs/Structures/Cultural/Churches/ChurchSmall_E_01/ChurchSmall_E_01_Base.et" {
+ coords 2499.99 -0.732 2256.156
+}
+Vehicle S105_FIA1 : "{9B6708D7E9950488}Prefabs/Vehicles/Wheeled/S105/S105_FIA.et" {
+ coords 1911.874 60.11 2332.553
+ angles 0 103.131 0
+}
+Vehicle S105_yellow1 : "{A6B0D2923262E755}Prefabs/Vehicles/Wheeled/S105/S105_yellow.et" {
+ coords 2752.081 77.4 1636.458
+ angles 0 -152.494 0
+}
+Vehicle S105_green1 : "{AD80FB47D868C775}Prefabs/Vehicles/Wheeled/S105/S105_green.et" {
+ coords 3350.319 1.392 2177.773
+}
+SCR_LoadoutManager : "{B54D08AEA74A5354}Prefabs/MP/Managers/Loadouts/LoadoutManager_Editor.et" {
+ coords -2.266 -1.202 -105.824
+ m_aPlayerLoadouts {
+  SCR_FactionPlayerLoadout "{5596D845DBEEF78C}" {
+   m_sLoadoutResource "{2F912ED6E399FF47}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_Unarmed.et"
+  }
+  SCR_FactionPlayerLoadout "{5596D8455CFBE540}" {
+   m_sLoadoutResource "{98EB9CDD85B8C92C}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Unarmed.et"
+  }
+  SCR_FactionPlayerLoadout "{5596D844009597AC}" {
+   m_sLoadoutResource "{854C04F0EA2129CC}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_Unarmed.et"
+  }
+  SCR_PlayerArsenalLoadout "{568CC9D1BC0FCCF3}" {
+   m_sLoadoutResource "{2F912ED6E399FF47}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_Unarmed.et"
+  }
+  SCR_PlayerArsenalLoadout "{568CC9D1B0926B78}" {
+   m_sLoadoutResource "{98EB9CDD85B8C92C}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Unarmed.et"
+  }
+  SCR_PlayerArsenalLoadout "{568CC9D1B2D77D1F}" {
+   m_sLoadoutResource "{854C04F0EA2129CC}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_Unarmed.et"
+  }
+  SCR_FactionPlayerLoadout "{607AA5C7CC976D12}" {
+   m_sLoadoutResource "{3A2FBAD5B929AC4B}Prefabs/Characters/Factions/CIV/GenericCivilians/Character_CIV_Turtleneck_3.et"
+  }
+  SCR_FactionPlayerLoadout "{61069306CE3712F4}" {
+   m_sLoadoutResource "{3A2FBAD5B929AC4B}Prefabs/Characters/Factions/CIV/GenericCivilians/Character_CIV_Turtleneck_3.et"
+  }
+  SCR_FactionPlayerLoadout "{61069306CC96B466}" {
+   m_sLoadoutResource "{3A2FBAD5B929AC4B}Prefabs/Characters/Factions/CIV/GenericCivilians/Character_CIV_Turtleneck_3.et"
+  }
+  SCR_FactionPlayerLoadout "{6106F7F7BAA2E2F4}" {
+   m_sLoadoutResource "{3A2FBAD5B929AC4B}Prefabs/Characters/Factions/CIV/GenericCivilians/Character_CIV_Turtleneck_3.et"
+  }
+  SCR_PlayerArsenalLoadout "{607AA5C7CFD1A0A2}" {
+   m_sLoadoutResource "{3A2FBAD5B929AC4B}Prefabs/Characters/Factions/CIV/GenericCivilians/Character_CIV_Turtleneck_3.et"
+  }
+ }
+}
+$grp SCR_CaptureAndHoldArea : "{F4649500E51DF810}Prefabs/MP/Modes/CaptureAndHold/Areas/CaptureAndHoldArea_Major.et" {
+ {
+  coords 1906.271 60.11 2333.323
+  TriggerShapeType Sphere
+  SphereRadius 10
+  m_bDecayProgressWhenUncontested 0
+  m_sAreaSymbol "Mirkwood"
+  {
+   SCR_EnemyProximityWarningArea {
+    components {
+     SCR_FactionAffiliationComponent "{6A5EC69596A407BB}" {
+      "faction affiliation" "US"
+     }
+     RplComponent "{6A5E830035B1451B}" {
+      Streamable Disabled
+     }
+    }
+    TriggerShapeType Sphere
+    SphereRadius 300
+    DrawShape 1
+    TriggerActivationType "All changes"
+    PeriodicQueries 1
+    UpdatePeriod 0.1
+   }
+   GenericEntity : "{45C675ED3CFBBEC5}Prefabs/Props/Military/Compositions/US/ArsenalBox_US.et" {
+    components {
+     SCR_ArsenalComponent "{56F2C6D1431AD9AF}" {
+      m_eSupportedArsenalItemTypes 475114
+     }
+     SCR_ResourceComponent "{5D7D07D2F7A252D2}" {
+      m_aContainers {
+       SCR_ResourceContainer "{6A5C57A3857B5F39}" {
+        m_eResourceRights ALL
+        m_fResourceValueCurrent 1000
+        m_fResourceValueMax 1000
+       }
+      }
+     }
+    }
+    coords -0.432 -0.406 -1.899
+   }
+   SCR_SpawnPoint : "{5A2220DD0C16958B}Prefabs/MP/Spawning/SpawnPoint_US.et" {
+    coords 10.969 0.447 -6.161
+    angles 0 -63.302 0
+    m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
+     Name "A Spawn"
+    }
+   }
+  }
+ }
+ {
+  coords 3104.299 16.451 2729.57
+  TriggerShapeType Sphere
+  SphereRadius 10
+  m_bDecayProgressWhenUncontested 0
+  m_sAreaSymbol "Fort City"
+  {
+   SCR_EnemyProximityWarningArea {
+    components {
+     SCR_FactionAffiliationComponent "{6A5EC69591B7EB2A}" {
+      "faction affiliation" "USSR"
+     }
+     RplComponent "{6A5E8300099A18E3}" {
+      Streamable Disabled
+     }
+    }
+    TriggerShapeType Sphere
+    SphereRadius 300
+    DrawShape 1
+    TriggerActivationType "All changes"
+    PeriodicQueries 1
+    UpdatePeriod 0.1
+   }
+   GenericEntity : "{45C675ED3CFBBEC5}Prefabs/Props/Military/Compositions/US/ArsenalBox_US.et" {
+    components {
+     SCR_ArsenalComponent "{56F2C6D1431AD9AF}" {
+      m_eSupportedArsenalItemTypes 475114
+     }
+     SCR_ResourceComponent "{5D7D07D2F7A252D2}" {
+      m_aContainers {
+       SCR_ResourceContainer "{6A5C57A3857B5F39}" {
+        m_eResourceRights ALL
+        m_fResourceValueCurrent 1000
+        m_fResourceValueMax 1000
+       }
+      }
+     }
+    }
+    coords 3.733 -0.451 9.587
+    angles 0 39.515 0
+   }
+   SCR_SpawnPoint : "{5A2220DD0C16958B}Prefabs/MP/Spawning/SpawnPoint_US.et" {
+    coords 10.667 0.633 13.291
+    angles 0 -111.076 0
+    m_sFaction "USSR"
+    m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
+     Name "B Spawn"
+    }
+   }
+  }
+ }
+ {
+  coords 3353.648 1.124 2179.907
+  TriggerShapeType Sphere
+  SphereRadius 10
+  m_bDecayProgressWhenUncontested 0
+  m_sAreaSymbol "Jungle Beach"
+  {
+   SCR_EnemyProximityWarningArea {
+    components {
+     SCR_FactionAffiliationComponent "{6A5EC695993CE0FA}" {
+      "faction affiliation" "FIA"
+     }
+     RplComponent "{6A5E83000DBC9DD4}" {
+      Streamable Disabled
+     }
+    }
+    TriggerShapeType Sphere
+    SphereRadius 300
+    DrawShape 1
+    TriggerActivationType "All changes"
+    PeriodicQueries 1
+    UpdatePeriod 0.1
+   }
+   GenericEntity : "{45C675ED3CFBBEC5}Prefabs/Props/Military/Compositions/US/ArsenalBox_US.et" {
+    components {
+     SCR_ArsenalComponent "{56F2C6D1431AD9AF}" {
+      m_eSupportedArsenalItemTypes 475114
+     }
+     SCR_ResourceComponent "{5D7D07D2F7A252D2}" {
+      m_aContainers {
+       SCR_ResourceContainer "{6A5C57A3857B5F39}" {
+        m_eResourceRights ALL
+        m_fResourceValueCurrent 1000
+        m_fResourceValueMax 1000
+       }
+      }
+     }
+    }
+    coords 1.13 -0.164 -0.75
+   }
+   SCR_SpawnPoint : "{5A2220DD0C16958B}Prefabs/MP/Spawning/SpawnPoint_US.et" {
+    coords -1.024 1.48 -11.179
+    m_sFaction "FIA"
+    m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
+     Name "C Spawn"
+    }
+   }
+  }
+ }
+ {
+  coords 2741.721 77.558 1641.577
+  TriggerShapeType Sphere
+  SphereRadius 10
+  m_bDecayProgressWhenUncontested 0
+  m_sAreaSymbol "Mini Camp"
+  {
+   SCR_EnemyProximityWarningArea {
+    components {
+     SCR_FactionAffiliationComponent "{6A5EC6958340D832}" {
+      "faction affiliation" "CIA"
+     }
+     RplComponent "{6A5E830002B50DC1}" {
+      Streamable Disabled
+     }
+    }
+    TriggerShapeType Sphere
+    SphereRadius 300
+    DrawShape 1
+    TriggerActivationType "All changes"
+    PeriodicQueries 1
+    UpdatePeriod 0.1
+   }
+   GenericEntity : "{45C675ED3CFBBEC5}Prefabs/Props/Military/Compositions/US/ArsenalBox_US.et" {
+    components {
+     SCR_ArsenalComponent "{56F2C6D1431AD9AF}" {
+      m_eSupportedArsenalItemTypes 475114
+     }
+     SCR_ResourceComponent "{5D7D07D2F7A252D2}" {
+      m_aContainers {
+       SCR_ResourceContainer "{6A5C57A3857B5F39}" {
+        m_eResourceRights ALL
+        m_fResourceValueCurrent 1000
+        m_fResourceValueMax 1000
+       }
+      }
+     }
+    }
+    coords 4.686 -0.141 -7.113
+    angles 0 131.767 0
+   }
+   SCR_SpawnPoint : "{5A2220DD0C16958B}Prefabs/MP/Spawning/SpawnPoint_US.et" {
+    coords 9.48 0.98 -10.15
+    angles 0 -55.315 0
+    m_sFaction "CIV"
+    m_Info SCR_UIInfo "{56B4CC4ECACA2C37}" {
+     Name "D Spawn"
+    }
+   }
+  }
+ }
+ {
+  coords 2500.211 147.062 2255.77
+  TriggerShapeType Sphere
+  SphereRadius 10
+  m_bDecayProgressWhenUncontested 0
+  m_sAreaSymbol "Church Hill"
+  {
+   SCR_EnemyProximityWarningArea {
+    components {
+     SCR_FactionAffiliationComponent "{6A5EC6958F144416}" {
+     }
+     RplComponent "{6A5E83001086DA7B}" {
+      Streamable Disabled
+     }
+    }
+    TriggerShapeType Sphere
+    SphereRadius 300
+    DrawShape 1
+    TriggerActivationType "All changes"
+    PeriodicQueries 1
+    UpdatePeriod 0.1
+   }
+   GenericEntity : "{45C675ED3CFBBEC5}Prefabs/Props/Military/Compositions/US/ArsenalBox_US.et" {
+    components {
+     SCR_ArsenalComponent "{56F2C6D1431AD9AF}" {
+      m_eSupportedArsenalItemTypes 475114
+     }
+     SCR_ResourceComponent "{5D7D07D2F7A252D2}" {
+      m_aContainers {
+       SCR_ResourceContainer "{6A5C57A3857B5F39}" {
+        m_eResourceRights ALL
+        m_fResourceValueCurrent 1000
+        m_fResourceValueMax 1000
+       }
+      }
+     }
+    }
+    coords -1.714 0.164 10.144
+   }
+  }
+ }
+}
